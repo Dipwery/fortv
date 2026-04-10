@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Showfori</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="main-container">
+        <div class="video-section">
+            <video id="videoPlayer" controls></video>
+            <div id="videoTitle">একটি চ্যানেল বাছাই করুন...</div>
+        </div>
+
+        <div class="sidebar">
+            <div class="search-box">
+                <input type="text" id="channelSearch" class="form-control bg-dark text-white border-secondary" placeholder="চ্যানেল খুঁজুন...">
+            </div>
+
+            <div class="channel-list-container">
+                <div id="channelList">
+                    </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+    <script src="main.js"></script>
+</body>
+</html>
